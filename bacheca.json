@@ -1,0 +1,99 @@
+{
+ "nome": "Bacheca di Gianni",
+ "sotto": "Gianni, coordinatore del soccorso di Forni di Sopra",
+ "t": 1798394110,
+ "aggiornata": "2026-12-27",
+ "orari": [
+  [
+   "Varmost",
+   "8:30",
+   "16:00",
+   "8:15"
+  ],
+  [
+   "Davost",
+   "9:00",
+   "16:15",
+   "8:45"
+  ]
+ ],
+ "turno": [
+  "Prendi la radio in cassa",
+  "Prova radio con il caposervizio",
+  "Chiama il caposervizio: di’ che siamo operativi",
+  "Controlla tutti i presidi",
+  "Controlla i DAE"
+ ],
+ "avvisi": [
+  {
+   "id": "2026-12-27-1",
+   "data": "2026-12-27",
+   "titolo": "Informazioni e procedure",
+   "voci": [
+    {
+     "t": "Varmost",
+     "p": [
+      "I presidi sono a monte di ogni impianto.",
+      "Spinale, materasso e cucchiaio sono a monte 2 (102 monte).",
+      "DAE: uno sotto in cassa (101 valle), uno a monte 1 e uno a monte 2 (Malga Varmost)."
+     ],
+     "mappa": [
+      "varmost",
+      "102 monte",
+      "Mostra 102 monte sulla cartina"
+     ]
+    },
+    {
+     "t": "Radio VHF",
+     "icona": "Radio VHF",
+     "p": [
+      "A Varmost: in cassa, alla partenza della seggiovia (101 valle).",
+      "A Davost: in cassa, alla partenza della seggiovia (105 valle).",
+      "Fate la prova radio con il caposervizio prima di iniziare."
+     ]
+    },
+    {
+     "t": "Davost",
+     "p": [
+      "I presidi sono sotto, alla partenza, DAE compreso.",
+      "Dobbiamo coprire anche l’anello di fondo e il Fantasy Park: ci accompagna PromoTurismo con motoslitta e carrello."
+     ],
+     "mappa": [
+      "davost",
+      "105 valle",
+      "Mostra i presidi sulla cartina"
+     ]
+    },
+    {
+     "t": "Serve un DAE in fretta",
+     "p": [
+      "Chiama il caposervizio: il DAE può arrivare in motoslitta."
+     ]
+    },
+    {
+     "t": "Piste",
+     "p": [
+      "Studiate bene i nomi delle piste e dei collegamenti."
+     ],
+     "mappa": [
+      "varmost",
+      "",
+      "Apri la cartina con i nomi"
+     ]
+    },
+    {
+     "t": "Gruppo Soccorso Forni",
+     "p": [
+      "Si usa soprattutto per leggere. Scrivete solo comunicazioni importanti."
+     ]
+    },
+    {
+     "t": "Domande",
+     "p": [
+      "Potete chiamare Gianni quando volete."
+     ]
+    }
+   ]
+  }
+ ]
+}

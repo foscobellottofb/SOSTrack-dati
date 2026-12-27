@@ -1,0 +1,287 @@
+{
+ "v": 2,
+ "promoAgg": "2026-12-27",
+ "sosAgg": "2026-12-22",
+ "promo": {
+  "2026-12-28": {
+   "sauris": [
+    "Fachin Angelica"
+   ],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [
+    "Seggiovia Cimacuta (105)"
+   ],
+   "davost": [
+    "JULIA"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "S.O.S. FVG"
+   ]
+  },
+  "2026-12-29": {
+   "sauris": [
+    "Fachin Angelica"
+   ],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [
+    "Seggiovia Cimacuta (105)"
+   ],
+   "davost": [
+    "JULIA"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "S.O.S. FVG"
+   ]
+  },
+  "2026-12-30": {
+   "sauris": [
+    "Petris Emiliano"
+   ],
+   "capo": "Genghi Pierre",
+   "chiuso": [
+    "Seggiovia Cimacuta (105)"
+   ],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "Fachin Angelica",
+    "JULIA"
+   ]
+  },
+  "2026-12-31": {
+   "sauris": [
+    "Fachin Angelica"
+   ],
+   "capo": "Genghi Pierre",
+   "chiuso": [
+    "Seggiovia Cimacuta (105)"
+   ],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "JULIA"
+   ]
+  },
+  "2027-01-01": {
+   "sauris": [
+    "Petris Emiliano"
+   ],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "JULIA"
+   ]
+  },
+  "2027-01-02": {
+   "sauris": [
+    "Fachin Angelica"
+   ],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "JULIA"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "S.O.S. FVG"
+   ]
+  },
+  "2027-01-03": {
+   "sauris": [
+    "Fachin Angelica"
+   ],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "JULIA"
+   ]
+  }
+ },
+ "sos": {
+  "2026-12-26": {
+   "forni": [
+    "Toniutti R. (RG)",
+    "Del Favero E."
+   ]
+  },
+  "2026-12-27": {
+   "forni": [
+    "Toniutti R. (RG)",
+    "Paoletti L."
+   ]
+  },
+  "2026-12-28": {
+   "piancavallo": [
+    "Biancat M. (RG)",
+    "Biancat G."
+   ],
+   "forni": [
+    "Del Favero E. (RG)",
+    "Micoli M."
+   ],
+   "colalto": [
+    "Piovesana F."
+   ]
+  },
+  "2026-12-29": {
+   "forni": [
+    "Del Favero E. (RG)",
+    "Bellotto F."
+   ],
+   "piancavallo": [
+    "Colussi Mas (RG)",
+    "Piovesana F."
+   ],
+   "colalto": [
+    "Santarossa A."
+   ]
+  },
+  "2026-12-30": {
+   "forni": [
+    "Del Favero E. (RG)",
+    "Bellotto F."
+   ],
+   "piancavallo": [
+    "Scagnetti A. (RG)",
+    "Santarossa A."
+   ],
+   "colalto": [
+    "Tarussio L."
+   ]
+  },
+  "2026-12-31": {
+   "forni": [
+    "Bellotto F. (RG)",
+    "Grizzo A."
+   ]
+  },
+  "2027-01-01": {
+   "forni": [
+    "Bellotto F. (RG)",
+    "Grizzo A."
+   ]
+  },
+  "2027-01-02": {
+   "piancavallo": [
+    "Colussi Mas (RG)",
+    "Santarossa A."
+   ],
+   "colalto": [
+    "Paoletti L."
+   ],
+   "forni": [
+    "Toniutti R. (RG)",
+    "Perin A."
+   ]
+  },
+  "2027-01-03": {
+   "piancavallo": [
+    "Pazzaglia F. (RG)",
+    "Paoletti L."
+   ],
+   "forni": [
+    "Toniutti R. (RG)",
+    "Perin A."
+   ],
+   "colalto": [
+    "Rossi C."
+   ]
+  },
+  "2027-01-04": {
+   "piancavallo": [
+    "Colussi Mas (RG)",
+    "Nadin D."
+   ],
+   "forni": [
+    "Del Favero E. (RG)",
+    "Perin A."
+   ],
+   "colalto": [
+    "Piovesana F."
+   ]
+  },
+  "2027-01-05": {
+   "forni": [
+    "Bellotto F. (RG)",
+    "Babudri M."
+   ],
+   "piancavallo": [
+    "Biancat M. (RG)",
+    "Biancat G."
+   ],
+   "colalto": [
+    "Santarossa A."
+   ]
+  },
+  "2027-01-06": {
+   "colalto": [
+    "Bellotto F."
+   ],
+   "piancavallo": [
+    "Pujatti R. (RG)",
+    "Favento M."
+   ],
+   "forni": [
+    "Toniutti R. (RG)",
+    "Paoletti L."
+   ]
+  },
+  "2027-01-09": {
+   "garapc": [
+    "Grizzo A.",
+    "Nadin D."
+   ],
+   "forni": [
+    "Toniutti R. (RG)",
+    "Perin A."
+   ],
+   "colalto": [
+    "Piovesana F."
+   ],
+   "piancavallo": [
+    "Stele' F. (RG)",
+    "Santarossa A."
+   ]
+  },
+  "2027-01-10": {
+   "piancavallo": [
+    "Colussi Mas (RG)",
+    "Bellotto F."
+   ],
+   "forni": [
+    "Del Favero E. (RG)",
+    "Perin A."
+   ],
+   "garapc": [
+    "Grizzo A.",
+    "Rossi C."
+   ],
+   "gara": [
+    "Macor G.",
+    "Toniutti R."
+   ],
+   "colalto": [
+    "Santarossa A."
+   ]
+  },
+  "2027-01-11": {
+   "gara": [
+    "Del Favero E.",
+    "Toniutti R."
+   ]
+  }
+ },
+ "t": 1798394110
+}
