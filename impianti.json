@@ -1,0 +1,1053 @@
+{
+ "aggiornata": "2026-12-27",
+ "giorni": {
+  "2026-12-28": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Crescini Guido"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "chiuso": true
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Somvilla Claudio"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2026-12-29": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Antoniacomi Gabriel"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Crescini Guido"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "chiuso": true
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Zilli Paolo"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Zacchini Valentino"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2026-12-30": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Cella Jvan"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Crescini Guido"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Antoniacomi Gabriel"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "chiuso": true
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Zilli Paolo"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Coradazzi Simone"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Coradazzi Simone"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Coradazzi Simone"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2026-12-31": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Cella Jvan"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Tremonti Nikolas"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Crescini Guido"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "chiuso": true
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Rabassi Fabio"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Zilli Paolo"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2027-01-01": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Crescini Guido"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Rabassi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Somvilla Claudio"
+      ]
+     ]
+    ]
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Zacchini Valentino"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Sponchia Diego",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2027-01-02": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Antoniacomi Gabriel"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Rabassi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Zilli Paolo"
+      ]
+     ]
+    ]
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Somvilla Claudio"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  },
+  "2027-01-03": {
+   "101": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Antoniacomi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Polo Riccardo"
+      ]
+     ]
+    ]
+   },
+   "102": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Tonello Sandro"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Crescini Guido"
+      ]
+     ]
+    ]
+   },
+   "103": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Colman Pierino"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Lozza Mirco"
+      ]
+     ]
+    ]
+   },
+   "105": {
+    "righe": [
+     [
+      "Valle, macchinista",
+      [
+       "Rabassi Fabio"
+      ]
+     ],
+     [
+      "Monte, agente",
+      [
+       "Zilli Paolo"
+      ]
+     ]
+    ]
+   },
+   "107": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Cella Marco"
+      ]
+     ],
+     [
+      "Agente",
+      [
+       "Somvilla Claudio"
+      ]
+     ]
+    ]
+   },
+   "104": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "106": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "108": {
+    "righe": [
+     [
+      "Macchinista",
+      [
+       "Clerici Luca"
+      ]
+     ],
+     [
+      "Agenti",
+      [
+       "Zacchini Valentino",
+       "Dorigo Veronica"
+      ]
+     ]
+    ],
+    "nota": "Squadra di tutti i tappeti di Davost: il piano non dice chi è su quale."
+   },
+   "cassa-varmost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Pilosio Daniela",
+       "Alessio Francesca"
+      ]
+     ]
+    ]
+   },
+   "cassa-davost": {
+    "righe": [
+     [
+      "In cassa",
+      [
+       "Orso Barbara"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "t": 1798486518
+}
