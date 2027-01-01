@@ -1,6 +1,6 @@
 {
  "v": 2,
- "promoAgg": "2026-12-27",
+ "promoAgg": "2027-01-01",
  "sosAgg": "2026-12-22",
  "promo": {
   "2026-12-28": {
@@ -105,6 +105,88 @@
    ],
    "varmost": [
     "Coradazzi Simone",
+    "JULIA"
+   ]
+  },
+  "2027-01-04": {
+   "sauris": [],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "JULIA"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "S.O.S. FVG"
+   ]
+  },
+  "2027-01-05": {
+   "sauris": [],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "JULIA"
+   ]
+  },
+  "2027-01-06": {
+   "sauris": [],
+   "capo": "Genghi Pierre",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "Coradazzi Simone",
+    "JULIA"
+   ]
+  },
+  "2027-01-07": {
+   "sauris": [],
+   "capo": "Genghi Pierre",
+   "chiuso": [],
+   "davost": [
+    "JULIA"
+   ],
+   "varmost": [
+    "Fachin Angelica",
+    "PATRES"
+   ]
+  },
+  "2027-01-08": {
+   "sauris": [],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "Coradazzi Simone"
+   ],
+   "varmost": [
+    "Fachin Angelica",
+    "JULIA"
+   ]
+  },
+  "2027-01-09": {
+   "sauris": [],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
+    "JULIA"
+   ]
+  },
+  "2027-01-10": {
+   "sauris": [],
+   "capo": "D'Andrea Valentino",
+   "chiuso": [],
+   "davost": [
+    "S.O.S. FVG"
+   ],
+   "varmost": [
     "JULIA"
    ]
   }
@@ -283,5 +365,5 @@
    ]
   }
  },
- "t": 1798394110
+ "t": 1798819825
 }
